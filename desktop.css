@@ -1,0 +1,88 @@
+.col-1 {width: 8.33%;}
+.col-2 {width: 16.66%;}
+.col-3 {width: 25%;}
+.col-4 {width: 33.33%;}
+.col-5 {width: 41.66%;}
+.col-6 {width: 50%;}
+.col-7 {width: 58.33%;}
+.col-8 {width: 66.66%;}
+.col-9 {width: 75%;}
+.col-10 {width: 83.33%;}
+.col-11 {width: 91.66%;}
+.col-12 {width: 100%;}
+
+
+body{
+    background-color: rgb(240, 246, 248);
+}
+/*navbar start*/
+.nav-logo{
+    text-align: center;
+}
+.nav-heading h1{
+    text-align: right;
+}
+.navbar-menu{
+    flex-direction: row;
+    justify-content: flex-end;
+}
+.navbar-menu a{
+    padding: 5px 10px;
+    margin: 20px 0;
+    background-color: transparent;
+}
+/*navbar ends*/ 
+
+/* profile design start */
+
+.profile .Top-Icon{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    right: 130px;
+    top: 20px;
+    transition: transform 3sec;
+}
+.profile .Top-Icon:hover{
+    transform: rotate(90deg);
+}
+.profile-desc p{
+    color: rgb(112, 109, 109);
+    margin: opx auto 10px auto;
+    text-align: center;
+    width: 50%;
+    margin: 0 auto;
+}
+.profile .Bottom-Icon{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    top: 350px;
+    left: 130px;
+    transition: transform 3sec;
+}
+.profile .Bottom-Icon:hover{
+   transform: rotate(-90deg);
+}
+.profile::after{
+    content: '';
+    display: table;
+    clear: both;
+}
+
+/* profile design End */
+
+/* about me design start */
+.about-me-image img{
+        border: 5px solid rgb(184, 185, 180);
+        border-radius: 50%;
+        height: 320px;
+        width: 280px;
+}
+.about-me-desc p{
+    text-align: left;
+}
+
+
+
+/* about me design ends */
